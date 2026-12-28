@@ -1,3 +1,4 @@
+import { GENERAL_CONTENT_DISCLOSURE } from '../disclosures';
 import { useState } from 'react';
 import Lightbox from './Lightbox';
 
@@ -61,7 +62,7 @@ export default function Hero() {
           </div>
           
           <p className="mt-6 text-xs text-investoria-muted/70">
-            Pre-launch. Investing will be offered through a partner broker-dealer. Not financial advice.
+            Pre-launch. {GENERAL_CONTENT_DISCLOSURE}
           </p>
         </div>
 

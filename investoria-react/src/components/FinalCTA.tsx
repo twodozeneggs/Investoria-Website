@@ -1,3 +1,4 @@
+import { BROKERAGE_DISCLOSURE, BROKERAGE_MORE_INFO, GENERAL_CONTENT_DISCLOSURE, RISK_DISCLOSURE } from '../disclosures';
 import React, { useState } from 'react';
 
 export default function FinalCTA() {
@@ -264,9 +265,8 @@ export default function FinalCTA() {
         {/* Disclaimer */}
         <div className="text-center">
           <p className="text-sm text-investoria-muted/70 leading-relaxed max-w-2xl mx-auto">
-            Investoria is pre-launch. Joining the waitlist doesn't open an account or move any money. When investing goes live it will be
-            offered through a partner broker-dealer; investing involves risk, including possible loss of principal. Not financial advice.
-            We respect your privacy and won't spam you.
+            Investoria is pre-launch. Joining the waitlist doesn't open an account or move any money. {BROKERAGE_DISCLOSURE}{' '}
+            {BROKERAGE_MORE_INFO} {GENERAL_CONTENT_DISCLOSURE} {RISK_DISCLOSURE} We respect your privacy and won't spam you.
           </p>
         </div>
       </div>

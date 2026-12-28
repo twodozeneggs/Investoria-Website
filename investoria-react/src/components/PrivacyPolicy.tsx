@@ -1,3 +1,4 @@
+import { BROKERAGE_DISCLOSURE } from '../disclosures';
 export default function PrivacyPolicy() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-green-800 via-green-900 to-green-1000 text-investoria-text">
@@ -29,7 +30,7 @@ export default function PrivacyPolicy() {
           
           <div className="bg-green-800/30 p-4 rounded-lg border border-gold-400/30 mb-8 mt-6">
             <p className="text-sm text-gold-400 font-medium">
-              <strong>Last Updated:</strong> September 16, 2025
+              <strong>Last Updated:</strong> December 28, 2026
             </p>
           </div>
 
@@ -85,7 +86,7 @@ export default function PrivacyPolicy() {
               </p>
               <ul className="list-disc list-inside text-investoria-muted space-y-2 ml-4">
                 <li><strong className="text-gold-300">Provide Services:</strong> Enable account access, investment visualization, and platform features</li>
-                <li><strong className="text-gold-300">Process Investments:</strong> Facilitate investment transactions through our broker-dealer partners</li>
+                <li><strong className="text-gold-300">Process Investments:</strong> Facilitate investment transactions through Alpaca Securities, LLC, the broker-dealer and custodian for client accounts</li>
                 <li><strong className="text-gold-300">Personalize Experience:</strong> Customize your city-building investment journey</li>
                 <li><strong className="text-gold-300">Communicate:</strong> Send account updates, educational content, and service notifications</li>
                 <li><strong className="text-gold-300">Ensure Security:</strong> Protect against fraud and unauthorized access</li>
@@ -191,7 +192,7 @@ export default function PrivacyPolicy() {
 
           <div className="mt-8 text-center">
             <p className="text-xs text-investoria-muted/70 leading-relaxed">
-              <strong>Regulatory note:</strong> Investoria is pre-launch and works toward compliance with applicable privacy laws, including CCPA and GDPR where they apply. When investing becomes available, it is intended to be offered through a partner broker-dealer (member FINRA/SIPC).
+              <strong>Regulatory note:</strong> Investoria is pre-launch and works toward compliance with applicable privacy laws, including CCPA and GDPR where they apply. {BROKERAGE_DISCLOSURE}
             </p>
           </div>
         </div>

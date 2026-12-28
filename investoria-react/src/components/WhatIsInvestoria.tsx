@@ -1,3 +1,4 @@
+import { ADVISORY_DISCLOSURE } from '../disclosures';
 import { useScrollAnimation } from '../hooks/useScrollAnimation';
 
 const pillars = [
@@ -40,6 +41,7 @@ export default function WhatIsInvestoria() {
             Investoria is a real investing app wrapped in a cozy city you build. You invest in stocks and ETFs, and your portfolio
             comes to life as a place — not a spreadsheet. It's designed for first-time investors, without feeling childish.
           </p>
+          <p className="mt-4 text-sm text-investoria-muted/70 max-w-3xl mx-auto leading-relaxed">{ADVISORY_DISCLOSURE}</p>
         </div>
 
         <div className="grid md:grid-cols-3 gap-6">
