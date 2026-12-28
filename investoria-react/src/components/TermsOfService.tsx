@@ -1,3 +1,4 @@
+import { ADVISORY_DISCLOSURE, BROKERAGE_DISCLOSURE, BROKERAGE_MORE_INFO, GENERAL_CONTENT_DISCLOSURE, REGISTRATION_DISCLOSURE } from '../disclosures';
 export default function TermsOfService() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-green-800 via-green-900 to-green-1000 text-investoria-text">
@@ -29,7 +30,7 @@ export default function TermsOfService() {
           
           <div className="bg-green-800/30 p-4 rounded-lg border border-gold-400/30 mb-8 mt-6">
             <p className="text-sm text-gold-400 font-medium">
-              <strong>Last Updated:</strong> September 16, 2025
+              <strong>Last Updated:</strong> December 28, 2026
             </p>
           </div>
 
@@ -55,7 +56,7 @@ export default function TermsOfService() {
               <ul className="list-disc list-inside text-investoria-muted space-y-2 ml-4">
                 <li>Provides educational content about investing and financial markets</li>
                 <li>Lets users visualize a stock and ETF portfolio as a building city, where holdings shape the city and buildings level up through XP, achievements, and engagement</li>
-                <li>Is designed, at launch, to enable real stock and ETF investing through a partner broker-dealer (this feature is not yet live)</li>
+                <li>Is designed, at launch, to enable non-discretionary digital investment advice and real stock and ETF investing, using brokerage accounts held at Alpaca Securities, LLC (this feature is not yet live)</li>
                 <li>Offers gamified, city-building experiences to support financial literacy</li>
               </ul>
             </section>
@@ -67,8 +68,8 @@ export default function TermsOfService() {
                   <strong>Important Investment Disclosures:</strong>
                 </p>
                 <ul className="list-disc list-inside text-investoria-muted space-y-2 ml-4">
-                  <li>Investoria is for educational and entertainment purposes</li>
-                  <li>All content is not financial advice and should not be considered as such</li>
+                  <li>{GENERAL_CONTENT_DISCLOSURE}</li>
+                  <li>{ADVISORY_DISCLOSURE}</li>
                   <li>Past performance does not guarantee future results</li>
                   <li>All investments carry risk of loss, including potential loss of principal</li>
                   <li>You should consult with qualified financial professionals before making investment decisions</li>
@@ -106,7 +107,7 @@ export default function TermsOfService() {
             <section>
               <h2 className="text-2xl font-bold text-gold-400 mb-4">6. Investment Services and Third-Party Partnerships</h2>
               <p className="text-investoria-muted leading-relaxed">
-                Once investing is available, investment services will be provided through a partner broker-dealer. Investoria acts as a technology platform and does not provide investment advice or act as a broker-dealer. All investment transactions will be subject to the terms and conditions of the partner broker-dealer.
+                {ADVISORY_DISCLOSURE} {BROKERAGE_DISCLOSURE} Brokerage accounts and transactions will also be subject to Alpaca Securities, LLC’s terms and conditions. {BROKERAGE_MORE_INFO}
               </p>
             </section>
 
@@ -120,7 +121,7 @@ export default function TermsOfService() {
             <section>
               <h2 className="text-2xl font-bold text-gold-400 mb-4">8. Regulatory Compliance</h2>
               <p className="text-investoria-muted leading-relaxed">
-                Investoria intends to operate in compliance with applicable securities laws and regulations. At launch, investment services are intended to be provided through a FINRA-registered partner broker-dealer. We reserve the right to restrict access based on regulatory requirements.
+                Investoria intends to operate in compliance with applicable securities laws and regulations. {REGISTRATION_DISCLOSURE} We reserve the right to restrict access based on regulatory requirements.
               </p>
             </section>
 
@@ -140,7 +141,7 @@ export default function TermsOfService() {
 
           <div className="mt-12 pt-8 border-t border-gold-400/30 text-center">
             <p className="text-xs text-investoria-muted/70 leading-relaxed">
-              <strong>Securities Disclosure:</strong> Investoria is pre-launch. When available, investment services are intended to be provided through a partner broker-dealer (member FINRA/SIPC). Investoria is not a registered broker-dealer or investment adviser.
+              <strong>Securities Disclosure:</strong> Investoria is pre-launch. {REGISTRATION_DISCLOSURE} {BROKERAGE_DISCLOSURE}
             </p>
           </div>
         </div>

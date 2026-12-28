@@ -4,7 +4,7 @@ const steps = [
   {
     n: '1',
     title: 'Invest in real stocks & ETFs',
-    body: 'Start small and build a portfolio of real companies and funds. At launch, investing happens through a partner broker-dealer — you own the actual holdings.',
+    body: 'Start small and build a portfolio of real companies and funds. At launch, your holdings will sit in a brokerage account in your name at Alpaca Securities, LLC.',
   },
   {
     n: '2',

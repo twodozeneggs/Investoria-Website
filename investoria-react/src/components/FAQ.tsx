@@ -1,3 +1,4 @@
+import { ADVISORY_DISCLOSURE, BROKERAGE_DISCLOSURE, BROKERAGE_MORE_INFO, GENERAL_CONTENT_DISCLOSURE } from '../disclosures';
 import { useScrollAnimation } from '../hooks/useScrollAnimation';
 
 const faqs = [
@@ -7,7 +8,11 @@ const faqs = [
   },
   {
     q: 'Who actually holds my money and investments?',
-    a: 'Investoria is a technology and education platform, not a broker-dealer. When investing goes live, your trades and holdings will be handled by a partner broker-dealer — a licensed firm (member FINRA/SIPC) — not by Investoria itself.',
+    a: `Alpaca Securities, LLC, not Investoria. ${BROKERAGE_DISCLOSURE} ${BROKERAGE_MORE_INFO}`,
+  },
+  {
+    q: 'Does Investoria give investment advice?',
+    a: `${GENERAL_CONTENT_DISCLOSURE} ${ADVISORY_DISCLOSURE}`,
   },
   {
     q: 'Do buildings grow when my stocks go up?',
@@ -27,7 +32,7 @@ const faqs = [
   },
   {
     q: 'Is it good for complete beginners?',
-    a: 'Yes. There’s a guided “New to investing” path that helps you set up your first portfolio with a starter theme, plus “I know the basics” and “Expert” paths if you want to move faster.',
+    a: 'Yes. There’s a guided “New to investing” path that helps you set up your first portfolio with a starter theme, plus “I know the basics” and “Expert” paths if you want to move faster. You make the final decision on every investment.',
   },
   {
     q: 'What does it cost?',

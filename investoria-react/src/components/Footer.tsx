@@ -1,4 +1,5 @@
-
+import DisclosureLinks from './DisclosureLinks';
+import { ADVISORY_DISCLOSURE, BROKERAGE_DISCLOSURE, BROKERAGE_MORE_INFO, GENERAL_CONTENT_DISCLOSURE, REGISTRATION_DISCLOSURE, RISK_DISCLOSURE } from '../disclosures';
 export default function Footer() {
   const currentYear = new Date().getFullYear();
 
@@ -13,7 +14,8 @@ export default function Footer() {
         </div>
 
         {/* Navigation */}
-        <nav className="flex items-center gap-8" aria-label="Footer navigation">
+        <nav className="flex flex-wrap items-center justify-center gap-x-8 gap-y-4" aria-label="Footer navigation">
+          <DisclosureLinks className="text-investoria-muted hover:text-gold-400 transition-colors duration-200 font-medium" />
           <button 
             onClick={() => {
               window.history.pushState({}, '', '/terms');
@@ -48,9 +50,8 @@ export default function Footer() {
       {/* Bottom disclaimer */}
       <div className="mt-12 pt-8 border-t border-green-800/30 text-center">
         <p className="text-investoria-muted/70 text-xs max-w-3xl mx-auto leading-relaxed">
-          Investoria is pre-launch. When investing goes live, it will be offered through a partner broker-dealer — Investoria is a
-          technology and education platform, not a broker-dealer or investment adviser. Nothing here is financial advice, and investing
-          involves risk, including the possible loss of principal. Always consider your own circumstances before investing.
+          Investoria is pre-launch. {REGISTRATION_DISCLOSURE} {GENERAL_CONTENT_DISCLOSURE}{' '}
+          {ADVISORY_DISCLOSURE} {BROKERAGE_DISCLOSURE} {BROKERAGE_MORE_INFO} {RISK_DISCLOSURE} Always consider your own circumstances before investing.
         </p>
       </div>
     </footer>
