@@ -1,12 +1,11 @@
 // Single source for regulatory wording and disclosure-document links.
-// Wording must stay consistent
-// with the filed Form ADV Part 2A and Form CRS. Update it when those filings change.
+// Wording must stay consistent with the filed Form ADV Part 2A and Form CRS.
+// Update it when those filings change.
 
-// Always serves the most recently filed Form CRS.
-export const FORM_CRS_URL = 'https://reports.adviserinfo.sec.gov/crs/crs_344482.pdf';
-// Points at one brochure version. Replace it whenever an amended Part 2A is filed.
-export const FORM_ADV_2A_URL =
-  'https://files.adviserinfo.sec.gov/IAPD/Content/Common/crd_iapd_Brochure.aspx?BRCHR_VRSN_ID=1057996';
+// Copies of the filed documents, downloaded from adviserinfo.sec.gov (CRD 344482).
+// Replace both PDFs in public/disclosures/ whenever an amendment is filed.
+export const FORM_CRS_URL = '/disclosures/investoria-form-crs.pdf';
+export const FORM_ADV_2A_URL = '/disclosures/investoria-form-adv-part-2a.pdf';
 
 export const BROKERAGE_DISCLOSURE =
   'When Investoria’s advisory service launches, clients will be required to establish and maintain a brokerage account with Alpaca Securities, LLC, which will provide brokerage, execution, and custody services. Investoria is not a broker-dealer.';
